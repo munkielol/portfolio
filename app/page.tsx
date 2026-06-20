@@ -4,13 +4,13 @@ import ProjectCard from "@/app/components/projectCard";
 export default function Home() {
   const projects = [
     {
-      title: "Learning Hub",
+      title: "Learning OS",
       shortDescription: "A website that turns any topics you wanna learn into a structured and customized course.",
       detailedDescription: "...",
       techStack: ["Next.js", "React", "FastAPI", 
             "TypeScript", "Tailwind CSS", "Python"],
-      imageSrc: "/projects/learning_hub.png",
-      imageAlt: "Screenshot of Learning Hub",
+      imageSrc: "/projects/learning_os.png",
+      imageAlt: "A screenshot of Learning OS",
     },
     {
       title: "Learning Hub 2",
